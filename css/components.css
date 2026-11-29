@@ -1510,3 +1510,314 @@
     font-size: var(--font-size-body);
     line-height: 1.7;
 }
+
+
+/* =========================================
+   CONTACT PAGE STYLES
+========================================= */
+
+/* Contact Hero Section */
+
+.contact-hero-section {
+    padding: 100px 0;
+    background-color: var(--color-background-secondary);
+    text-align: center;
+}
+
+.contact-hero-container {
+    max-width: 900px;
+}
+
+.contact-hero-label {
+    margin-bottom: 20px;
+    color: var(--color-accent);
+    font-size: var(--font-size-small);
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.contact-hero-title {
+    margin-bottom: 24px;
+    color: var(--color-primary);
+    font-size: var(--font-size-h1);
+    line-height: 1.2;
+}
+
+.contact-hero-description {
+    max-width: 750px;
+    margin: 0 auto;
+    color: var(--color-secondary);
+    font-size: var(--font-size-body);
+    line-height: 1.8;
+}
+
+
+/* Contact Information Section */
+
+.contact-information-section {
+    padding: 80px 0;
+    background-color: var(--color-background-card);
+}
+
+.contact-information-heading {
+    max-width: 700px;
+    margin-bottom: 40px;
+}
+
+.contact-information-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.contact-information-card {
+    padding: 32px;
+    background-color: var(--color-background-main);
+    border: 1px solid #E1E5E6;
+    border-radius: 8px;
+}
+
+.contact-information-card h3 {
+    margin-bottom: 16px;
+    color: var(--color-primary);
+    font-size: var(--font-size-h4);
+}
+
+.contact-information-card p {
+    margin: 0;
+    color: var(--color-secondary);
+    font-size: var(--font-size-small);
+    line-height: 1.7;
+}
+
+
+/* Contact Email Placeholder */
+
+.contact-email-placeholder {
+    margin-top: 40px;
+    padding: 32px;
+    background-color: var(--color-background-secondary);
+    border-radius: 8px;
+    text-align: center;
+}
+
+.contact-email-placeholder h3 {
+    margin-bottom: 12px;
+    color: var(--color-primary);
+    font-size: var(--font-size-h4);
+}
+
+.contact-email-placeholder p {
+    margin-bottom: 12px;
+    color: var(--color-secondary);
+    font-size: var(--font-size-small);
+    line-height: 1.7;
+}
+
+.contact-email-placeholder .contact-email-status {
+    margin-bottom: 0;
+    color: var(--color-accent);
+    font-weight: 600;
+}
+
+
+/* =========================================
+   PRIVACY POLICY PAGE STYLES
+========================================= */
+
+/* Privacy Policy Hero */
+.privacy-hero-section {
+    padding: 100px 0;
+    background-color: var(--color-background-secondary);
+    text-align: center;
+}
+
+.privacy-hero-container {
+    max-width: 900px;
+}
+
+.privacy-hero-label {
+    margin-bottom: 20px;
+    color: var(--color-accent);
+    font-size: var(--font-size-small);
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.privacy-hero-title {
+    margin-bottom: 24px;
+    color: var(--color-primary);
+    font-size: var(--font-size-h1);
+    line-height: 1.2;
+}
+
+.privacy-hero-description {
+    max-width: 750px;
+    margin: 0 auto;
+    color: var(--color-secondary);
+    font-size: var(--font-size-body);
+    line-height: 1.8;
+}
+
+/* Privacy Policy Content */
+.privacy-content-section {
+    padding: 80px 0;
+    background-color: var(--color-background-card);
+}
+
+.privacy-content-container {
+    max-width: 900px;
+}
+
+.privacy-last-updated {
+    margin-bottom: 40px;
+    color: var(--color-secondary);
+    font-size: var(--font-size-small);
+}
+
+.privacy-content-block {
+    margin-bottom: 36px;
+}
+
+.privacy-content-block h2 {
+    margin-bottom: 16px;
+    color: var(--color-primary);
+    font-size: var(--font-size-h3);
+}
+
+.privacy-content-block p,
+.privacy-content-block li {
+    color: var(--color-secondary);
+    font-size: var(--font-size-small);
+    line-height: 1.8;
+}
+
+.privacy-content-block p {
+    margin-bottom: 16px;
+}
+
+.privacy-content-block ul {
+    margin: 0 0 16px 24px;
+    padding: 0;
+}
+
+.privacy-content-block li {
+    margin-bottom: 8px;
+}
+
+.privacy-content-block a {
+    color: var(--color-accent);
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.privacy-content-block a:hover {
+    color: var(--color-primary);
+}
+
+
+/* =========================================
+   DISCLAIMER PAGE STYLES
+========================================= */
+
+/* Disclaimer Hero */
+.disclaimer-hero-section {
+    padding: 100px 0;
+    background-color: var(--color-background-secondary);
+    text-align: center;
+}
+
+.disclaimer-hero-container {
+    max-width: 900px;
+}
+
+.disclaimer-hero-label {
+    margin-bottom: 20px;
+    color: var(--color-accent);
+    font-size: var(--font-size-small);
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.disclaimer-hero-title {
+    margin-bottom: 24px;
+    color: var(--color-primary);
+    font-size: var(--font-size-h1);
+    line-height: 1.2;
+}
+
+.disclaimer-hero-description {
+    max-width: 750px;
+    margin: 0 auto;
+    color: var(--color-secondary);
+    font-size: var(--font-size-body);
+    line-height: 1.8;
+}
+
+/* Disclaimer Content */
+.disclaimer-content-section {
+    padding: 80px 0;
+    background-color: var(--color-background-card);
+}
+
+.disclaimer-content-container {
+    max-width: 900px;
+}
+
+.disclaimer-last-updated {
+    margin-bottom: 40px;
+    color: var(--color-secondary);
+    font-size: var(--font-size-small);
+}
+
+.disclaimer-content-block {
+    margin-bottom: 36px;
+}
+
+.disclaimer-content-block h2 {
+    margin-bottom: 16px;
+    color: var(--color-primary);
+    font-size: var(--font-size-h3);
+}
+
+.disclaimer-content-block p {
+    margin-bottom: 16px;
+    color: var(--color-secondary);
+    font-size: var(--font-size-small);
+    line-height: 1.8;
+}
+
+.disclaimer-content-block a {
+    color: var(--color-accent);
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.disclaimer-content-block a:hover {
+    color: var(--color-primary);
+}
+
+
+/* =========================================
+   FOOTER LEGAL NAVIGATION
+========================================= */
+
+.footer-legal-nav-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-legal-nav-list a {
+    color: var(--color-background-card);
+    font-size: var(--font-size-small);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-legal-nav-list a:hover {
+    color: var(--color-accent);
+}

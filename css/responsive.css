@@ -755,3 +755,129 @@
     }
 
 }
+
+
+/* =========================================
+   CONTACT PAGE RESPONSIVE STYLES
+========================================= */
+
+/* Tablet */
+
+@media (max-width: 1023px) {
+
+    .contact-information-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* Mobile */
+
+@media (max-width: 767px) {
+
+    .contact-hero-section {
+        padding: 70px 0;
+    }
+
+    .contact-hero-title {
+        font-size: 36px;
+    }
+
+    .contact-hero-description {
+        font-size: 17px;
+    }
+
+    .contact-information-section {
+        padding: 60px 0;
+    }
+
+    .contact-information-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .contact-information-card {
+        padding: 24px;
+    }
+
+    .contact-email-placeholder {
+        margin-top: 28px;
+        padding: 24px;
+    }
+
+}
+
+
+/* =========================================
+   PRIVACY POLICY RESPONSIVE STYLES
+========================================= */
+
+/* Mobile */
+@media (max-width: 767px) {
+
+    .privacy-hero-section {
+        padding: 70px 0;
+    }
+
+    .privacy-hero-title {
+        font-size: 36px;
+    }
+
+    .privacy-hero-description {
+        font-size: 17px;
+    }
+
+    .privacy-content-section {
+        padding: 60px 0;
+    }
+
+    .privacy-last-updated {
+        margin-bottom: 32px;
+    }
+
+    .privacy-content-block {
+        margin-bottom: 30px;
+    }
+
+    .privacy-content-block h2 {
+        font-size: 24px;
+    }
+}
+
+
+/* =========================================
+   DISCLAIMER RESPONSIVE STYLES
+========================================= */
+
+/* Mobile */
+@media (max-width: 767px) {
+
+    .disclaimer-hero-section {
+        padding: 70px 0;
+    }
+
+    .disclaimer-hero-title {
+        font-size: 36px;
+    }
+
+    .disclaimer-hero-description {
+        font-size: 17px;
+    }
+
+    .disclaimer-content-section {
+        padding: 60px 0;
+    }
+
+    .disclaimer-last-updated {
+        margin-bottom: 32px;
+    }
+
+    .disclaimer-content-block {
+        margin-bottom: 30px;
+    }
+
+    .disclaimer-content-block h2 {
+        font-size: 24px;
+    }
+}
