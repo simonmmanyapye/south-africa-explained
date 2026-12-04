@@ -1155,10 +1155,15 @@
     width: 100%;
     max-width: 900px;
     margin: 0 auto;
-    overflow: hidden;
-    background-color: #000000;
-    border-radius: 8px;
+}
+
+.episode-video-container iframe {
+    display: block;
+    width: 100%;
     aspect-ratio: 16 / 9;
+    height: auto;
+    border: 0;
+    border-radius: 8px;
 }
 
 .episode-video-container iframe {
@@ -1820,4 +1825,42 @@
 
 .footer-legal-nav-list a:hover {
     color: var(--color-accent);
+}
+
+/* Article Social Sharing */
+
+.article-sharing-links {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.sharing-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 10px;
+    background-color: var(--bg-secondary);
+    border-radius: 50%;
+    transition: background-color 0.2s ease,
+                transform 0.2s ease;
+}
+
+.sharing-link img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.sharing-link:hover {
+    background-color: var(--border-color);
+    transform: translateY(-3px);
+}
+
+.sharing-link:focus-visible {
+    outline: 2px solid var(--teal);
+    outline-offset: 3px;
 }
