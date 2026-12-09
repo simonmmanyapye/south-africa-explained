@@ -5,8 +5,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_ZA">
+    <meta property="og:site_name" content="South Africa Explained">
+    <meta property="og:title" content="South Africa Explained | Understanding South Africa, One Story at a Time">
+    <meta property="og:description" content="Explore South Africa's political system through clear, accessible and well-researched articles and podcasts.">
+    <meta property="og:image" content="https://YOUR-DOMAIN/assets/images/og/sa-explained-logo-light.svg">
+    <meta property="og:image:alt" content="South Africa Explained — Understanding South Africa, one story at a time.">
+    <meta property="og:url" content="https://YOUR-DOMAIN/">
 
-    <meta name="description" content="Understanding South Africa, one story at a time.">
+    <!-- Twitter / X Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="South Africa Explained | Understanding South Africa, One Story at a Time">
+    <meta name="twitter:description" content="Explore South Africa through clear, accessible and well-researched articles and podcasts.">
+    <meta name="twitter:image" content="https://YOUR-DOMAIN/assets/images/og/sa-explained-logo-light.svg">
+    <meta name="twitter:image:alt" content="South Africa Explained — Understanding South Africa, one story at a time.">
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon/sa-explained-logo.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/sa-explained-logo.svg">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon/sa-explained-logo.svg">
+    <link rel="shortcut icon" href="assets/icons/favicon/sa-explained-logo.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/favicon/sa-explained-logo.svg">
+
+    <meta name="description" content="Explore South Africa's political system through clear, accessible and well-researched articles and podcasts.">
 
     <title>South Africa Explained | Understanding South Africa</title>
 
@@ -23,60 +47,70 @@
 
 </head>
 
-<body>
+<body id="top">
 
     <!-- Website Header -->
     <header class="site-header">
 
-    <div class="container header-container">
+        <div class="container header-container">
 
-        <!-- Website Logo -->
-        <a href="index.html" class="site-logo">
-            South Africa Explained
-        </a>
+            <!-- Website Logo -->
+            <a href="#top" class="logo" aria-label="South Africa Explained - Home">
+                <img
+                    src="../../../assets/images/logo/sa-explained-logo.svg"
+                    alt="South Africa Explained"
+                    class="logo-image"
+                >
+            </a>
 
-        <!-- Main Navigation -->
-        <nav class="site-nav" aria-label="Main navigation">
+            <!-- Main Navigation -->
+            
+            <nav class="site-nav" aria-label="Main navigation">
 
-            <ul class="nav-list">
+                <ul class="nav-list">
 
-                <li>
-                    <a href="pages/politics/index.html">Politics</a>
-                </li>
+                    <li>
+                        <a href="pages/politics/index.html">Politics</a>
+                    </li>
 
-                <li>
-                    <a href="pages/business/index.html">Business</a>
-                </li>
+                    <li>
+                        <a href="podcasts/index.html">Podcast</a>
+                    </li>
+            <!--    <li>
+                        <a href="pages/business/index.html">Business</a>
+                    </li>
+                    <li>
+                        <a href="pages/business/index.html">Business</a>
+                    </li>
 
-                <li>
-                    <a href="pages/history/index.html">History</a>
-                </li>
+                    <li>
+                        <a href="pages/history/index.html">History</a>
+                    </li>
 
-                <li>
-                    <a href="pages/law/index.html">Law</a>
-                </li>
+                    <li>
+                        <a href="pages/law/index.html">Law</a>
+                    </li>
 
-                <li>
-                    <a href="pages/celebrity-lifestyle/index.html">
-                        Celebrity & Lifestyle
-                    </a>
-                </li>
+                    <li>
+                        <a href="pages/celebrity-lifestyle/index.html">
+                            Celebrity & Lifestyle
+                        </a>
+                    </li>
 
-                <li>
-                    <a href="pages/tech/index.html">Tech</a>
-                </li>
+                    <li>
+                        <a href="pages/tech/index.html">Tech</a>
+                    </li> -->
+                </ul>
 
-            </ul>
+            </nav> 
+            
 
-        </nav>
-
-    </div>
+        </div>
 
     </header>
     
     <!-- Main Website Content -->
     <main>
-
         <!-- Hero Section -->
         <section class="hero-section">
 
@@ -102,12 +136,14 @@
                     <div class="hero-actions">
 
                         <a href="#latest-articles" class="btn btn-primary">
-                            Explore Articles
+                            Explore Article
                         </a>
 
+                        <!--
                         <a href="#categories" class="btn btn-secondary">
                             Explore Categories
                         </a>
+                        -->
 
                     </div>
 
@@ -116,6 +152,7 @@
             </div>
 
         </section>
+
         <!-- Announcements Section -->
         <section class="announcements-section">
 
@@ -155,12 +192,12 @@
                         </span>
 
                         <h2 class="section-title">
-                            Featured Stories
+                            Featured Story
                         </h2>
                     </div>
 
                     <a href="#latest-articles" class="section-link">
-                        Explore All Stories
+                        Explore the Story
                     </a>
 
                 </div>
@@ -168,9 +205,9 @@
                 <article class="featured-card">
 
                     <img
-                        src="assets/images/articles/featured-story.jpg"
-                        alt="South African Parliament building"
-                        class="featured-card-image"
+                        src="assets/images/articles/politics/001-government-works/sa-government-pillars.svg"
+                        alt="Illustration explaining the three branches of South Africa's government"
+                        class="featured-article-image"
                     >
 
                     <div class="featured-card-body">
@@ -188,8 +225,11 @@
                             and systems that make up South Africa's government.
                         </p>
 
-                        <a href="pages/politics/index.html" class="btn btn-primary">
-                            Explore Politics
+                        <a
+                            href="pages/politics/articles/government-works.html"
+                            class="btn btn-primary"
+                        >
+                            Read Article
                         </a>
 
                     </div>
@@ -199,7 +239,9 @@
             </div>
 
         </section>
+
         <!-- Category Highlights Section -->
+        <!-- 
         <section class="category-highlights-section" id="categories">
 
             <div class="container">
@@ -261,6 +303,7 @@
             </div>
 
         </section>
+        -->
 
         <!-- Latest Articles Section -->
         <section class="latest-articles-section" id="latest-articles">
@@ -275,13 +318,14 @@
                         </span>
 
                         <h2 class="section-title">
-                            Latest Articles
+                            Latest Article
                         </h2>
                     </div>
 
-                    <a href="#categories" class="section-link">
+                    <!--<a href="#categories" class="section-link">
                         Explore Categories
                     </a>
+                    -->
 
                 </div>
 
@@ -291,7 +335,7 @@
                     <article class="content-card">
 
                         <img
-                            src="assets/images/articles/article-1.jpg"
+                            src="assets/images/articles/politics/001-government-works/sa-government-pillars.svg"
                             alt="South African Parliament"
                             class="content-card-image"
                         >
@@ -311,7 +355,7 @@
                                 of South Africa's government.
                             </p>
 
-                            <a href="pages/politics/index.html" class="content-card-link">
+                            <a href="pages/politics/articles/government-works.html" class="content-card-link">
                                 Read Article →
                             </a>
 
@@ -320,7 +364,8 @@
                     </article>
 
                     <!-- Article 2 -->
-                    <article class="content-card">
+                    
+                    <!-- <article class="content-card">
 
                         <img
                             src="assets/images/articles/article-2.jpg"
@@ -350,9 +395,10 @@
                         </div>
 
                     </article>
+                    -->
 
                     <!-- Article 3 -->
-                    <article class="content-card">
+                    <!--<article class="content-card">
 
                         <img
                             src="assets/images/articles/article-3.jpg"
@@ -382,13 +428,16 @@
                         </div>
 
                     </article>
+                    -->
 
                 </div>
 
             </div>
 
         </section>
+
         <!-- Worth Understanding Section -->
+         <!--
         <section class="worth-understanding-section">
 
             <div class="container">
@@ -408,8 +457,10 @@
                 </div>
 
                 <div class="understanding-grid">
+                -->
 
                     <!-- Explainer 1 -->
+                     <!--
                     <article class="content-card">
 
                         <div class="content-card-body">
@@ -435,8 +486,10 @@
                         </div>
 
                     </article>
+                -->
 
                     <!-- Explainer 2 -->
+                     <!--
                     <article class="content-card">
 
                         <div class="content-card-body">
@@ -461,8 +514,10 @@
                         </div>
 
                     </article>
+                -->
 
                     <!-- Explainer 3 -->
+                     <!--
                     <article class="content-card">
 
                         <div class="content-card-body">
@@ -494,6 +549,7 @@
             </div>
 
         </section>
+    -->
 
         <!-- Newsletter Section -->
         <section class="newsletter-section">
@@ -553,8 +609,12 @@
             <!-- Footer Brand -->
             <div class="footer-brand">
 
-                <a href="index.html" class="footer-logo">
-                    South Africa Explained
+                <a href="#top" class="logo" aria-label="South Africa Explained - Home">
+                    <img
+                        src="../../../assets/images/logo/sa-explained-logo-light.svg"
+                        alt="South Africa Explained"
+                        class="logo-image"
+                    >
                 </a>
 
                 <p class="footer-description">
@@ -572,6 +632,7 @@
                         <a href="pages/politics/index.html">Politics</a>
                     </li>
 
+                    <!--
                     <li>
                         <a href="pages/business/index.html">Business</a>
                     </li>
@@ -593,13 +654,14 @@
                     <li>
                         <a href="pages/tech/index.html">Tech</a>
                     </li>
+                    -->
 
                     <li>
-                        <a href="about/index.html">About</a>
+                        <a href="podcasts/index.html">Podcast</a>
                     </li>
 
                     <li>
-                        <a href="podcasts/index.html">Podcasts</a>
+                        <a href="about/index.html">About</a>
                     </li>
 
                     <li>
@@ -617,7 +679,7 @@
                             Disclaimer
                         </a>
                     </li>
-
+                    
                 </ul>
 
             </nav>
@@ -638,6 +700,8 @@
         </div>
 
     </footer>
+
+    <script src="assets/js/navigation.js" defer></script>
 
 </body>
 

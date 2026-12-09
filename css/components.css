@@ -1864,3 +1864,36 @@
     outline: 2px solid var(--teal);
     outline-offset: 3px;
 }
+/* Logo */
+.logo {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo-image {
+    display: block;
+    width: 80px;
+    height: auto;
+    object-fit: contain;
+}
+
+.featured-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+    overflow: hidden;
+}
+
+.featured-article-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 280px;
+    max-height: 380px;
+    object-fit: contain;
+}
+
+.featured-card-body {
+    padding: 32px;
+}

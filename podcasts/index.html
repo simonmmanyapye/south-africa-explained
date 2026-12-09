@@ -3,21 +3,40 @@
 <html lang="en">
 
 <head>
+    <!-- Character Encoding & Viewport -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description"
-        content="Explore South Africa Explained podcasts covering South African politics, business, history, law, celebrity and lifestyle, and technology.">
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Explore South Africa Explained podcasts covering South African politics, business, history, law, celebrity and lifestyle, and technology.">
+    <meta name="robots" content="index, follow">
 
     <title>Podcasts | South Africa Explained</title>
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_ZA">
+    <meta property="og:site_name" content="South Africa Explained">
+    <meta property="og:title" content="Podcasts | South Africa Explained">
+    <meta property="og:description" content="Listen to South Africa Explained podcasts covering politics, business, history, law, celebrity and lifestyle, and technology through clear, accessible conversations.">
+    <meta property="og:image" content="https://YOUR-DOMAIN/assets/images/og/sa-explained-logo-light.svg">
+    <meta property="og:image:alt" content="South Africa Explained — Understanding South Africa, one story at a time.">
+    <meta property="og:url" content="https://YOUR-DOMAIN/podcasts/index.html">
+
+    <!-- Twitter / X Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Podcasts | South Africa Explained">
+    <meta name="twitter:description" content="Explore podcasts explaining South African politics, business, history, law, culture and technology.">
+    <meta name="twitter:image" content="https://YOUR-DOMAIN/assets/images/og/sa-explained-logo-light.svg">
+    <meta name="twitter:image:alt" content="South Africa Explained — Understanding South Africa, one story at a time.">
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon/sa-explained-logo.svg">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
     <!-- Stylesheets -->
     <link rel="stylesheet" href="../css/style.css">
@@ -26,16 +45,19 @@
     <link rel="stylesheet" href="../css/responsive.css">
 </head>
 
-<body>
+<body id="top">
 
-    
     <header class="site-header">
 
         <div class="container header-container">
 
             <!-- Website Logo -->
-            <a href="../index.html" class="site-logo">
-                South Africa Explained
+            <a href="#top" class="site-logo" aria-label="South Africa Explained - Home">
+                <img
+                    src="../assets/images/logo/sa-explained-logo.svg"
+                    alt="South Africa Explained"
+                    class="logo-image"
+                >
             </a>
 
             <!-- Main Navigation -->
@@ -44,9 +66,14 @@
                 <ul class="nav-list">
 
                     <li>
+                        <a href="../index.html">Home</a>
+                    </li>
+
+                    <li>
                         <a href="../pages/politics/index.html">Politics</a>
                     </li>
 
+                    <!--
                     <li>
                         <a href="../pages/business/index.html">Business</a>
                     </li>
@@ -68,6 +95,7 @@
                     <li>
                         <a href="../pages/tech/index.html">Tech</a>
                     </li>
+                    -->
 
                 </ul>
 
@@ -77,8 +105,6 @@
 
     </header>
 
-
-    
     <main>
 
         <!-- Podcast Hero Section -->
@@ -101,15 +127,15 @@
                 </p>
 
                 <a href="#latest-episodes" class="btn btn-primary">
-                    Explore Episodes
+                    Explore Episode
                 </a>
 
             </div>
 
         </section>
 
-        
         <!-- Podcast Categories Section -->
+         <!--
         <section class="podcast-categories-section">
 
             <div class="container">
@@ -174,7 +200,7 @@
             </div>
 
         </section>
-
+        -->
 
         <!-- Featured Podcast Section -->
         <section class="featured-podcast-section">
@@ -198,7 +224,11 @@
                     <!-- Featured Episode Thumbnail -->
                     <div class="featured-podcast-thumbnail">
 
-                        <p>FEATURED PODCAST EPISODE</p>
+                        <img
+                            src="../assets/images/podcasts/001-government-works/sa-government-pillars.png"
+                            alt="Podcast thumbnail for How South Africa Is Governed"
+                            class="featured-podcast-image"
+                        >
 
                     </div>
 
@@ -243,7 +273,7 @@
                     </p>
 
                     <h2 class="section-title">
-                        Latest Episodes
+                        Latest Episode
                     </h2>
 
                     <p class="section-description">
@@ -261,7 +291,11 @@
                         <a href="episodes/how-south-africa-is-governed.html"
                             class="podcast-episode-thumbnail">
 
-                            <span>POLITICS</span>
+                            <img
+                                src="../assets/images/podcasts/001-government-works/sa-government-pillars.png"
+                                alt="Podcast thumbnail for How South Africa Is Governed"
+                                class="featured-podcast-image"
+                            >
 
                         </a>
 
@@ -290,6 +324,7 @@
                     </article>
 
                     <!-- Episode 2 -->
+                    <!--
                     <article class="podcast-episode-card">
 
                         <a href="episodes/how-your-money-works.html"
@@ -322,8 +357,10 @@
                         </div>
 
                     </article>
+                    -->
 
                     <!-- Episode 3 -->
+                     <!--
                     <article class="podcast-episode-card">
 
                         <a href="episodes/before-south-africa.html"
@@ -356,8 +393,10 @@
                         </div>
 
                     </article>
+                    -->
 
                     <!-- Episode 4 -->
+                     <!--
                     <article class="podcast-episode-card">
 
                         <a href="episodes/understanding-south-african-law.html"
@@ -390,8 +429,10 @@
                         </div>
 
                     </article>
+                    -->
 
                     <!-- Episode 5 -->
+                     <!--
                     <article class="podcast-episode-card">
 
                         <a href="episodes/south-african-success-stories.html"
@@ -424,8 +465,10 @@
                         </div>
 
                     </article>
+                    -->
 
                     <!-- Episode 6 -->
+                     <!--
                     <article class="podcast-episode-card">
 
                         <a href="episodes/south-african-tech-and-innovation.html"
@@ -458,7 +501,7 @@
                         </div>
 
                     </article>
-
+                    -->
 
                 </div>
 
@@ -466,79 +509,105 @@
 
         </section>
 
-
-
     </main>
-
 
     <footer class="site-footer">
 
-    <div class="container footer-container">
+        <div class="container footer-container">
 
-        <!-- Footer Brand -->
-        <div class="footer-brand">
+            <!-- Footer Brand -->
+            <div class="footer-brand">
 
-            <a href="index.html" class="footer-logo">
-                South Africa Explained
-            </a>
+                <a href="#top" class="footer-logo">
+                    <img
+                        src="../assets/images/logo/sa-explained-logo-light.svg"
+                        alt="South Africa Explained"
+                        class="logo-image"
+                    >
+                </a>
 
-            <p class="footer-description">
-                Understanding South Africa, one story at a time.
-            </p>
+                <p class="footer-description">
+                    Understanding South Africa, one story at a time.
+                </p>
+
+            </div>
+
+            <!-- Footer Navigation -->
+            <nav class="footer-nav" aria-label="Footer navigation">
+
+                <ul class="footer-nav-list">
+
+                    <li>
+                        <a href="../index.html">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="../pages/politics/index.html">Politics</a>
+                    </li>
+
+                    <!--
+                    <li>
+                        <a href="../pages/business/index.html">Business</a>
+                    </li>
+
+                    <li>
+                        <a href="../pages/history/index.html">History</a>
+                    </li>
+
+                    <li>
+                        <a href="../pages/law/index.html">Law</a>
+                    </li>
+
+                    <li>
+                        <a href="../pages/celebrity-lifestyle/index.html">
+                            Celebrity &amp; Lifestyle
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="../pages/tech/index.html">Tech</a>
+                    </li>
+                    -->
+
+                    <li>
+                        <a href="../about/index.html">About</a>
+                    </li>
+
+                    <li>
+                        <a href="../contact/index.html">Contact</a>
+                    </li>
+
+                    <li>
+                        <a href="../privacy-policy/index.html">Privacy Policy</a>
+                    </li>
+
+                    <li>
+                        <a href="../disclaimer/index.html">Disclaimer</a>
+                    </li>
+
+                </ul>
+
+            </nav>
 
         </div>
 
-        <!-- Footer Navigation -->
-        <nav class="footer-nav" aria-label="Footer navigation">
+        <!-- Copyright -->
+        <div class="footer-bottom">
 
-            <ul class="footer-nav-list">
+            <div class="container">
 
-                <li>
-                    <a href="pages/politics/index.html">Politics</a>
-                </li>
+                <p>
+                    &copy; 2026 South Africa Explained. All rights reserved.
+                </p>
 
-                <li>
-                    <a href="pages/business/index.html">Business</a>
-                </li>
-
-                <li>
-                    <a href="pages/history/index.html">History</a>
-                </li>
-
-                <li>
-                    <a href="pages/law/index.html">Law</a>
-                </li>
-
-                <li>
-                    <a href="pages/celebrity-lifestyle/index.html">
-                        Celebrity & Lifestyle
-                    </a>
-                </li>
-
-                <li>
-                    <a href="pages/tech/index.html">Tech</a>
-                </li>
-
-            </ul>
-
-        </nav>
-
-    </div>
-
-    <!-- Copyright -->
-    <div class="footer-bottom">
-
-        <div class="container">
-
-            <p>
-                &copy; 2026 South Africa Explained. All rights reserved.
-            </p>
+            </div>
 
         </div>
-
-    </div>
 
     </footer>
+    
+    <script src="../assets/js/navigation.js" defer></script>
+
 </body>
 
 </html>
