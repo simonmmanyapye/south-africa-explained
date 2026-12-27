@@ -82,20 +82,27 @@
 
 
 <body id="top">
-
-    <!-- Site Header -->
+    
+    <!-- Website Header -->
     <header class="site-header">
 
         <div class="container header-container">
 
-            <a href="#top" class="site-logo">
+            <!-- Website Logo -->
+            <a href="../index.html" class="site-logo logo"
+                aria-label="South Africa Explained - Home">
+
                 <img
                     src="../assets/images/logo/sa-explained-logo.svg"
                     alt="South Africa Explained"
                     class="logo-image"
                 >
+
+                <span class="logo-text">SA Finally Explained</span>
+
             </a>
 
+            <!-- Desktop Navigation -->
             <nav class="site-nav" aria-label="Main navigation">
 
                 <ul class="nav-list">
@@ -103,10 +110,15 @@
                     <li>
                         <a href="../index.html">Home</a>
                     </li>
+
                     <li>
                         <a href="../pages/politics/index.html">Politics</a>
                     </li>
-                    
+
+                    <li>
+                        <a href="../podcasts/index.html">Podcast</a>
+                    </li>
+
                     <!--
                     <li><a href="../pages/business/index.html">Business</a></li>
                     <li><a href="../pages/history/index.html">History</a></li>
@@ -114,16 +126,68 @@
                     <li><a href="../pages/celebrity-lifestyle/index.html">Celebrity &amp; Lifestyle</a></li>
                     <li><a href="../pages/tech/index.html">Tech</a></li>
                     -->
-                    <li>
-                        <a href="../podcasts/index.html">Podcast</a>
-                    </li>
+
                 </ul>
 
             </nav>
 
+            <!-- Mobile Hamburger Button -->
+            <button
+                class="mobile-menu-toggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="mobile-navigation"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
         </div>
 
     </header>
+
+    <!-- Mobile Navigation Overlay -->
+    <div class="mobile-menu-overlay"></div>
+
+    <!-- Mobile Slide-Out Navigation -->
+    <nav
+        class="mobile-nav"
+        id="mobile-navigation"
+        aria-label="Mobile navigation"
+        aria-hidden="true"
+    >
+
+        <div class="mobile-nav-header">
+
+            <span class="mobile-nav-title">Navigation</span>
+
+            <button
+                class="mobile-menu-close"
+                type="button"
+                aria-label="Close navigation menu"
+            >
+                &times;
+            </button>
+
+        </div>
+
+        <ul class="mobile-nav-list">
+
+            <li><a href="../index.html">Home</a></li>
+
+            <li><a href="../pages/politics/index.html">Politics</a></li>
+
+            <li><a href="../podcasts/index.html">Podcast</a></li>
+
+            <li><a href="../about/index.html">About</a></li>
+
+            <li><a href="../contact/index.html">Contact</a></li>
+
+        </ul>
+
+    </nav>
 
     <!-- Main Content -->   
     <main>
