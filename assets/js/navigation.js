@@ -115,3 +115,61 @@ document.addEventListener("keydown", event => {
     }
 
 });
+
+
+/* ========================================
+   ARTICLE SOCIAL SHARING
+======================================== */
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const sharingSections = document.querySelectorAll(".article-sharing");
+
+    sharingSections.forEach(section => {
+
+        const articleTitle = document.title;
+        const articleUrl = window.location.href;
+
+        const encodedTitle = encodeURIComponent(articleTitle);
+        const encodedUrl = encodeURIComponent(articleUrl);
+
+        const shareLinks = section.querySelectorAll("[data-share]");
+
+        shareLinks.forEach(link => {
+
+            const platform = link.dataset.share;
+
+            switch (platform) {
+
+                case "email":
+                    link.href =
+                        `mailto:?subject=${encodedTitle}&body=${encodedUrl}`;
+                    break;
+
+                case "facebook":
+                    link.href =
+                        `https://www.facebook.com/sharer/sharer.php?u=${encodedUrl}`;
+                    break;
+
+                case "linkedin":
+                    link.href =
+                        `https://www.linkedin.com/sharing/share-offsite/?url=${encodedUrl}`;
+                    break;
+
+                case "whatsapp":
+                    link.href =
+                        `https://wa.me/?text=${encodedTitle}%20${encodedUrl}`;
+                    break;
+
+                case "x":
+                    link.href =
+                        `https://twitter.com/intent/tweet?text=${encodedTitle}&url=${encodedUrl}`;
+                    break;
+
+            }
+
+        });
+
+    });
+
+});
